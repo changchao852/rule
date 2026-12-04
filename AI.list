@@ -28,6 +28,7 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai.com
 DOMAIN-SUFFIX,dexscreener.com
 DOMAIN-SUFFIX,ethereum-rpc.publicnode.com
+DOMAIN-KEYWORD,cursor
 
 #币圈
 DOMAIN-SUFFIX,lerf.tools
